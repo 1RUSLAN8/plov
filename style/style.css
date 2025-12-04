@@ -1,0 +1,236 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #FFE4C4;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    max-width: 1140px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.header-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 0;
+}
+
+.header-content h1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+    color: #c79044;
+    line-height: 50px;
+    font-family: 'RWP';
+}
+
+.carousel {
+    padding-top: 50px;
+}
+
+.group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* width: 1920px; */
+    background: #c79044;
+    margin: 0 auto;
+    padding:  2.5em;
+    overflow: hidden;
+    box-shadow: 0px 20px 20px #000;
+}
+
+.group:hover div{
+    animation-play-state: paused;
+}
+
+.card {
+    margin-left: 1em;
+    border-radius: 20px;
+    animation: animate 15s alternate infinite;
+}
+
+@keyframes animate {
+    0% {
+        transform: translateX(390px);
+    }
+    100% {
+        transform: translateX(-380px);
+    }
+}
+
+
+.main-opisaniy {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 50px;
+    font-size: 45px;
+    color: #c79044;
+    font-family: 'RWP';
+}
+
+.main-content p {
+    font-size: 25px;
+    margin-left: 20px;
+    color: #c79044;
+    font-family: 'SB'; 
+    text-shadow: 0px 1px 1px #000;
+}
+
+
+.main-content-border {
+    width: 1850px;
+    height: 1000px;
+    margin: 0 auto;
+    padding:  2.5em;
+    overflow: hidden;
+    box-shadow: 0px 20px 20px #000;
+    border-radius: 50px;
+    margin-top: 50px;
+    background: url(../images/ready.jpg) no-repeat center/cover;
+}
+
+.main-content-zakaz {
+     width: 800px;
+    height: 800px;
+    margin: 0 auto;
+    padding:  2.5em;
+    overflow: hidden;
+    box-shadow: 0px 20px 20px #000;
+    border-radius: 50px;
+    background-color: rgba(255, 255, 255, 0);
+    backdrop-filter: blur(1.9px);
+    margin-top: 80px ;
+}
+
+.main-content-zakaz h3 {
+    display: flex;
+    justify-content: center;
+}
+
+.main-content-connection{
+    font-size: 50px;
+    line-height: 60px;
+    font-family: 'RWP';
+    color: #c79044;
+}
+
+.main-content-whatsapp  {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 20px;
+}
+
+.whatsapp-main{
+    display: flex;
+    justify-content: center;
+}
+
+.main-cotent-link {
+    width: 350px;
+    margin: 0 auto;
+    padding:  1.5em;
+    overflow: hidden;
+    border-radius: 25px;
+    background-color: rgb(255, 246, 246);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+
+
+.main-content-button-whatsapp button {
+    width: 200px;
+    padding: 1.5em;
+    border-radius: 20px;
+    margin: 20px ;
+    cursor: pointer;
+}
+
+.main-content-button-whatsapp {
+    display: flex;
+    justify-content: center;
+}
+
+.whatsapp {
+    font-size: 19px;
+    font-family: 'SB';
+    padding: 0 20px;
+}
+
+.main-cotent-link img {
+    cursor: pointer;
+}
+
+.whatsapp-button {
+    font-family: 'SB';
+    font-size: 17px;
+    transition: background 450ms, color 450ms;
+}
+
+.whatsapp-button:hover {
+    background: #29a71a;
+    color: white;
+}
+
+
+
+
+.main-content-tel {
+    display: flex;
+    justify-content: center;
+    padding-top: 10px ;
+    
+}
+
+.tel-main {
+    display: flex;
+    justify-content: center;
+}
+
+.tel {
+    font-size: 20px;
+    font-family: 'SB';
+    padding: 0  55px;
+}
+
+.tel-button {
+    font-family: 'SB';
+    font-size: 17px;
+    transition: background 450ms,color 450ms;
+}
+
+.tel-button:hover {
+    background: #29a71a;
+    color: white;
+}
+
+.main-arrow {
+    display: flex;
+    justify-content: center;
+    padding:   10px;
+}
+
+
+
+
